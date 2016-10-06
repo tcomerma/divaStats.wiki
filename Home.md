@@ -4,7 +4,7 @@ Welcome to divaStats
 # About
 
 # Sample screnshots
-
+There are some screenshots of the visualizations and dashboards we are using [here](Screenshots).
 # Why?
 
 Notes:

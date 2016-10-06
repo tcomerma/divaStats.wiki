@@ -1,4 +1,4 @@
-Welcome to divaStats an elk setup for analysing Oracle Diva Archive statistics
+Welcome to divaStats, an elk setup for analysing Oracle Diva Archive statistics
 
 
 # About

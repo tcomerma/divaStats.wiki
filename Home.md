@@ -15,7 +15,9 @@ Notes:
 Easy peasy if you have VirtualBox+Vagrant+Ansible installed. Read the [installation page](installation) for more details
 
 # Usage
-Open browser and point to (http://localhost:8080/kibana4/). You'll see a page asking to select the **Time-Field name**; choose **@timestamp** and hit **create**. Then, you are ready to go.
+Open browser and point to (http://localhost:8080/kibana4/). You'll see a page asking to select the **Time-Field name**
+![Choose Time-Field name](https://github.com/tcomerma/divaStats/blob/master/images/screen-select_time_field.png) 
+Choose **@timestamp** and hit **create**. Then, you are ready to go.
 
 There is also Kopf (for administering indexes) installed: http://localhost:8080/_plugin/kopf/
 
